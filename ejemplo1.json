@@ -1,0 +1,14 @@
+{
+  "postId": 1,
+  "titulo": "Mi Primer Post de Prueba",
+  "autor": {
+    "id": 123,
+    "nombre": "marcosito123",
+    "email": "marcos@ejemplo.com"
+  },
+  "contenido": "Este es el contenido del post. Sirve para probar el parser JSON.",
+  "fecha": "2026-03-27",
+  "tags": ["tutorial", "http", "parser"],
+  "activo": true,
+  "visitas": 1547
+}

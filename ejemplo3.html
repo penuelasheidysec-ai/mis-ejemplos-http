@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Registro - Ejemplo 3</title>
+</head>
+<body>
+    <h1>Registro de Nuevo Usuario</h1>
+    
+    <form action="/registro" method="POST">
+        <fieldset>
+            <legend>Datos Personales</legend>
+            
+            <label>Nombre completo:</label>
+            <input type="text" name="fullname" required />
+            <br /><br />
+            
+            <label>Número de teléfono:</label>
+            <input type="number" name="phone" placeholder="10 dígitos" />
+            <br /><br />
+            
+            <label>Código postal:</label>
+            <input type="number" name="zipcode" />
+        </fieldset>
+        
+        <fieldset>
+            <legend>Credenciales</legend>
+            
+            <label>Nombre de usuario:</label>
+            <input type="text" id="user" name="username" />
+            <br /><br />
+            
+            <label>Contraseña:</label>
+            <input type="text" name="password" />
+        </fieldset>
+        
+        <input type="number" name="edad" hidden />
+        
+        <button type="submit">Registrarse</button>
+    </form>
+    
+    <footer>
+        <p>Footer del formulario de registro</p>
+        <p>Contacto: soporte@ejemplo.com</p>
+    </footer>
+</body>
+</html>
